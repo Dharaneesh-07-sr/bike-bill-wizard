@@ -33,6 +33,7 @@ const initialParts: PartItem[] = [
   { id: "brake_shoe_rr", label: "BRAKE SHOE RR", price: 0, quantity: 0 },
   { id: "bumper", label: "BUMPER", price: 0, quantity: 0 },
   { id: "capater_bush", label: "CAPATER BUSH", price: 0, quantity: 0 },
+  { id: "car_pd", label: "CAR P/D", price: 0, quantity: 0 },
   { id: "centre_stand", label: "CENTRE STAND", price: 0, quantity: 0 },
   { id: "chain_bolt", label: "CHAIN BOLT", price: 0, quantity: 0 },
   { id: "chain_kit", label: "CHAIN KIT", price: 0, quantity: 0 },
