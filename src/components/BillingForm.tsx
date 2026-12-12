@@ -37,6 +37,7 @@ const initialParts: PartItem[] = [
   { id: "centre_stand", label: "CENTRE STAND", price: 0, quantity: 0 },
   { id: "chain_bolt", label: "CHAIN BOLT", price: 0, quantity: 0 },
   { id: "chain_kit", label: "CHAIN KIT", price: 0, quantity: 0 },
+  { id: "chain_sparket", label: "CHAIN SPARKET", price: 0, quantity: 0 },
   { id: "clutch_bearing", label: "CLUTCH BEARING", price: 0, quantity: 0 },
   { id: "clutch_bush", label: "CLUTCH BUSH", price: 0, quantity: 0 },
   { id: "clutch_liver", label: "CLUTCH LIVER", price: 0, quantity: 0 },
